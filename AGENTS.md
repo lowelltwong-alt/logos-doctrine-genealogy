@@ -16,6 +16,15 @@ the Logos project family.
 Optimize for provenance, scope clarity, source-trust discipline, and human
 review gates. Do not optimize for early data volume.
 
+## Owner Decisions Of 2026-12-09 (Read Before Any Work)
+
+Read `docs/decisions/OWNER_DECISIONS_2026-12-09.md` first. It records the owner's
+2026-12-09 decisions across all six Logos-family repos: solo mode, handoff and commit
+conventions (`.ai/handoffs/<task_id>/handoff.md`, `<agent>/<task_id>-<slug>` branches,
+`Agent:` and `Task:` commit trailers), source-intake rules (AI drafts; only a human
+decides rights, contamination, allowed uses and sign-off), and the theological
+anthropology baseline (Scripture first, Nicene core, no default tradition).
+
 ## Live-Main Startup
 
 Before new AI-assisted work:
