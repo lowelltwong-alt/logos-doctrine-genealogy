@@ -12,4 +12,5 @@ reason_for_inclusion: "Show why the repo now exists and what remains gated befor
 - [data-readiness-lane-implementation-runbook.md](data-readiness-lane-implementation-runbook.md)
 - [data-readiness-owner-decision-template.md](data-readiness-owner-decision-template.md)
 - [first-task-and-readiness.md](first-task-and-readiness.md)
+- [source-intake-docket.md](source-intake-docket.md)
 

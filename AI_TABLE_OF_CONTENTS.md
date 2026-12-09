@@ -46,6 +46,7 @@ reason_for_inclusion: "Agents need tags and read-when guidance for authority, so
 - [docs/roadmap/data-readiness-lane-implementation-runbook.md](docs/roadmap/data-readiness-lane-implementation-runbook.md) - tags: `data-readiness`, `implementation-runbook`, `preflight`, `owner-gate`, `non-authorizing`; read after an owner selects one DR-OPTION lane and before any lane implementation PR.
 - [docs/roadmap/data-readiness-owner-decision-template.md](docs/roadmap/data-readiness-owner-decision-template.md) - tags: `owner-decision`, `data-readiness`, `lane-selection`, `audit`, `non-authorizing`; read when recording or checking an owner lane selection.
 - [.github/ISSUE_TEMPLATE/data_readiness_lane_selection.yml](.github/ISSUE_TEMPLATE/data_readiness_lane_selection.yml) - tags: `github-issue`, `owner-decision`, `data-readiness`, `lane-selection`; use to open the formal owner decision issue.
+- [docs/roadmap/source-intake-docket.md](docs/roadmap/source-intake-docket.md) - tags: `dr-option-b`, `source-intake`, `licensing`, `trust-tier`, `citation-shape`, `contamination`, `non-importing`; read before proposing any source reference, citation, or source-row validator.
 - [docs/roadmap/first-task-and-readiness.md](docs/roadmap/first-task-and-readiness.md) - tags: `first-task`, `readiness`, `why-this-repo-exists`.
 - [docs/governance/promotion-gates.md](docs/governance/promotion-gates.md) - tags: `promotion`, `reviewed-lineage`, `owner-gate`.
 
@@ -60,6 +61,7 @@ reason_for_inclusion: "Agents need tags and read-when guidance for authority, so
 - [scripts/validate_data_readiness_packet.py](scripts/validate_data_readiness_packet.py) - tags: `data-readiness`, `roadmap`, `owner-gate`, `non-authorizing`.
 - [scripts/validate_data_readiness_owner_gate.py](scripts/validate_data_readiness_owner_gate.py) - tags: `owner-decision`, `data-readiness`, `issue-template`, `lane-selection`, `non-authorizing`.
 - [scripts/validate_data_readiness_runbook.py](scripts/validate_data_readiness_runbook.py) - tags: `data-readiness`, `implementation-runbook`, `preflight`, `non-authorizing`.
+- [scripts/validate_source_intake_docket.py](scripts/validate_source_intake_docket.py) - tags: `dr-option-b`, `source-intake`, `data-free`, `non-authorizing`.
 - [scripts/validate_schema_mirrors.py](scripts/validate_schema_mirrors.py) - tags: `schema-mirror`, `dr-option-a`, `checksum`, `non-authorizing`.
 - [scripts/validate_mirror_freshness.py](scripts/validate_mirror_freshness.py) - tags: `mirror-freshness`, `schema-mirror`, `upstream-drift`, `w2-2`, `non-authorizing`; validates staleness fields and compares upstream governance schema hashes when a local governance checkout is available.
 - [scripts/validate_llos_v1_bootstrap.py](scripts/validate_llos_v1_bootstrap.py) - tags: `llos`, `empty-bootstrap`, `dad-read-only`, `authority-leakage`; validates the non-runtime adapter, empty lesson index, and fresh explicit approval requirement for every future DAD Doctrine-file write.

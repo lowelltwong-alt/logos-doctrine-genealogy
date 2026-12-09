@@ -13,6 +13,7 @@ CHECKS = [
     ("data_readiness_packet", "validate_data_readiness_packet"),
     ("data_readiness_owner_gate", "validate_data_readiness_owner_gate"),
     ("data_readiness_runbook", "validate_data_readiness_runbook"),
+    ("source_intake_docket", "validate_source_intake_docket"),
     ("schema_mirrors", "validate_schema_mirrors"),
     ("mirror_freshness", "validate_mirror_freshness"),
     ("llos_v1_bootstrap", "validate_llos_v1_bootstrap"),

@@ -1,7 +1,7 @@
 object_type: governance_dependency_map_mirror
 trust_zone: active_scaffold
 lifecycle_status: active
-provenance_note: "Created 2026-07-06 by Codex as the child-repo mirror required by the accepted Issue #83 scaffold. Updated 2026-07-07 to include the data-readiness decision packet, owner-gate, runbook validators, DR-OPTION-A schema mirror validator, and W2-2 schema mirror freshness validator. Updated 2026-07-11 for the W2-9 LLOS v1 non-runtime adapter and empty lesson-index bootstrap."
+provenance_note: "Created 2026-07-06 by Codex as the child-repo mirror required by the accepted Issue #83 scaffold. Updated 2026-07-07 to include the data-readiness decision packet, owner-gate, runbook validators, DR-OPTION-A schema mirror validator, and W2-2 schema mirror freshness validator. Updated 2026-07-11 for the W2-9 LLOS v1 non-runtime adapter and empty lesson-index bootstrap. Updated 2026-12-09 for the DR-OPTION-B source-intake docket and validator."
 reason_for_inclusion: "Keep local front doors, registry mirrors, validators, and authority controls tied to the upstream governance dependency map, including the approved metadata-only LLOS v1 mirror."
 schema_version: logos_child_governance_dependency_map_mirror.v1
 repo: logos-doctrine-genealogy
@@ -51,6 +51,7 @@ required_local_paths:
   - docs/roadmap/data-readiness-lane-implementation-runbook.md
   - docs/roadmap/data-readiness-owner-decision-template.md
   - docs/roadmap/first-task-and-readiness.md
+  - docs/roadmap/source-intake-docket.md
   - .github/ISSUE_TEMPLATE/data_readiness_lane_selection.yml
   - schemas/doctrine_genealogy/schema_mirror_manifest.yaml
   - schemas/doctrine_genealogy/date_block.v1.schema.json
@@ -72,6 +73,7 @@ validators:
   - scripts/validate_data_readiness_packet.py
   - scripts/validate_data_readiness_owner_gate.py
   - scripts/validate_data_readiness_runbook.py
+  - scripts/validate_source_intake_docket.py
   - scripts/validate_schema_mirrors.py
   - scripts/validate_mirror_freshness.py
 update_triggers:
