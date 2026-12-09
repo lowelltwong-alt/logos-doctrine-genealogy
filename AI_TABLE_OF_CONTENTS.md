@@ -26,6 +26,11 @@ reason_for_inclusion: "Agents need tags and read-when guidance for authority, so
 - [governance/llos_v1_adapter.yaml](governance/llos_v1_adapter.yaml) - tags: `llos`, `metadata-only`, `dad-read-only`, `non-runtime`; read before LLOS or DAD metadata work.
 - [governance/llos_v1_lesson_index.yaml](governance/llos_v1_lesson_index.yaml) - tags: `llos`, `empty-bootstrap`, `human-review`, `no-lessons`; read before proposing a local lesson record.
 
+## Studies
+
+- [studies/README.md](studies/README.md) - tags: `studies`, `silver-sandbox`, `non-canonical`; read before working on a provisional study.
+- [studies/westminster_scripture/README.md](studies/westminster_scripture/README.md) - tags: `westminster`, `scripture-and-interpretation`, `tradition-view`, `moved-from-sandbox`; read before the Westminster study.
+
 ## Registry Mirrors
 
 - [registry/README.md](registry/README.md) - tags: `registry`, `mirrors`, `governance-owned-values`.
