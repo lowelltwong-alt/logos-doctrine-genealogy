@@ -9,3 +9,8 @@ dist/
 build/
 *.egg-info/
 
+# Study private captures and runtime state stay outside the repository.
+studies/**/private/
+studies/**/runtime/
+studies/**/captures/
+studies/**/raw/

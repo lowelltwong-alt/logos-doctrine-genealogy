@@ -38,6 +38,12 @@ python -m pip install pytest pyyaml
 python scripts/run_validation_suite.py && python -m pytest -q
 ```
 
+## Studies
+
+[`studies/`](studies/README.md) holds provisional silver-sandbox research studies.
+The Westminster study of Scripture and interpretation moved here on 2026-12-09 from
+the former `logos-theology-anthropology-sandbox` repository, which is archived.
+
 ## Non-Authorizations
 
 This scaffold does not authorize:
