@@ -21,6 +21,12 @@ It is not ready for those records yet. The initial scaffold establishes front
 doors, mirrors, source-trust rules, profile-scope rules, relationship-verb
 controls, and fail-closed validators before data can exist.
 
+## Studies
+
+[`studies/`](studies/README.md) holds provisional silver-sandbox research studies.
+The Westminster study of Scripture and interpretation moved here on 2026-12-09 from
+the former `logos-theology-anthropology-sandbox` repository, which is archived.
+
 ## Non-Authorizations
 
 This scaffold does not authorize:

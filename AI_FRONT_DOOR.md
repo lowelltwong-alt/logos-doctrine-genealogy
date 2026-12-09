@@ -39,6 +39,10 @@ source-import owner without separate governance approval.
   as metadata-only mirrors of the approved upstream standard.
 - Prepare review packets for future owner decisions.
 - Prepare data-readiness decision packets that remain non-authorizing.
+- Work on provisional silver-sandbox studies under [`studies/`](studies/README.md)
+  (owner decision 2026-12-09, T790: the former
+  `logos-theology-anthropology-sandbox` was folded in here). Studies stay
+  non-canonical and create no doctrine-lineage records or source rows.
 
 ## Current Forbidden Work
 
