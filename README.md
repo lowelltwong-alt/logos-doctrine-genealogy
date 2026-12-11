@@ -21,6 +21,23 @@ It is not ready for those records yet. The initial scaffold establishes front
 doors, mirrors, source-trust rules, profile-scope rules, relationship-verb
 controls, and fail-closed validators before data can exist.
 
+## At a Glance
+
+| | |
+|---|---|
+| **Role** | Lineage plane of the [Logos project family](https://github.com/lowelltwong-alt/logos-governance-architecture): how doctrines develop across theologians and traditions, kept separate from Scripture data and from source texts. |
+| **Status** | Scaffold-only and data-free by design. The gates were built before any record may exist. |
+| **What is built** | Five versioned JSON Schemas (doctrine node, genealogy edge, evidence packet, provenance, date block), source-trust tiers, profile-scope rules, mirrors of upstream governance values with freshness checks, and twelve fail-closed validators with a test suite, all run in CI. |
+| **Design idea** | A contested doctrine stays scoped to the tradition or profile that holds it. Nothing here can promote itself, and AI output, embeddings and graph rank are never treated as theology. |
+| **Upstream** | [`logos-governance-architecture`](https://github.com/lowelltwong-alt/logos-governance-architecture) owns authority and vocabulary; source intake lives in [`logos-boundary-literature`](https://github.com/lowelltwong-alt/logos-boundary-literature). |
+
+Run every check with two commands (any OS):
+
+```bash
+python -m pip install pytest pyyaml
+python scripts/run_validation_suite.py && python -m pytest -q
+```
+
 ## Studies
 
 [`studies/`](studies/README.md) holds provisional silver-sandbox research studies.
